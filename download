@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.local.php
+*.sqlite*
+*.sql
+*.sql.gz
+*.tar.gz
+*.zip
+*.log
+private/
+public-sitemaps/
+home.html
